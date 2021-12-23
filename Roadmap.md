@@ -16,7 +16,7 @@ See also [Technical Roadmap](./Technical-Roadmap) for non visible enhancements a
 - [ ] Fullscreen on mobile shouldn't trigger address bar
 - [ ] Rename vectors
 - [x] Navigate to vector after creation
-- [x] Requesting edit access should favorite a vector
+- [ ] Requesting edit access should favorite a vector
 - [ ] View public vector without logging in (perhaps make alternate route/auth guard)
 - [ ] Landing page should be not just a "log in" button (maybe just use about dialog)
 - [ ] Indicate whether user can edit a loaded vector
