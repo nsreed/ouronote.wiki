@@ -22,7 +22,7 @@ See also [Technical Roadmap](./Technical-Roadmap) for non visible enhancements a
 - [ ] Indicate whether user can edit a loaded vector
   - [ ] Disable pen tool when user can't edit
 - [ ] Verify new user onboarding workflow
-  - [ ] Is your mom smart enough?
+  - [ ] Is @ultimape's mom able to use it?
 
 ## Alpha - Hard Launch Priorities (good enough to be used)
 
