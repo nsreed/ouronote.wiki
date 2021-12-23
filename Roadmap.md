@@ -1,3 +1,9 @@
+## About
+
+This is a currently a list of features and enhancements we hope to implement before launch.
+
+See also [Technical Roadmap](./Technical-Roadmap) for non visible enhancements and technical features.
+
 ## Soft Launch Priorities (good enough to be shared)
 
 - [ ] Undo (either a big ol' button, or autobook sketchbook - double-tap in lower-left of screen to undo)
@@ -44,7 +50,7 @@
 - [ ] Cordova (or react native rewrite) for mobile/desktop
 - [ ] Non-chromium browser support
 
-## bug
+## Running list of Known Bugs
 
 - [ ] User account creation
   - [ ] passwords don't match message
