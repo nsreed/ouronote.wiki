@@ -26,6 +26,7 @@ See also [Technical Roadmap](./Technical-Roadmap) for non visible enhancements a
 
 ## Alpha - Hard Launch Priorities (good enough to be used)
 
+- [ ] Tool properties should hide non applicable options upon tool change
 - [ ] Selected Items
   - [ ] Selection context menu
     - [ ] Bring to front
