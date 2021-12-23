@@ -6,7 +6,7 @@ See also [Technical Roadmap](./Technical-Roadmap) for non visible enhancements a
 
 ## Early Alpha - Soft Launch Priorities (good enough to be shared)
 
-- [ ] Undo (either a big ol' button, or autobook sketchbook - double-tap in lower-left of screen to undo)
+- [ ] Undo (either a big ol' button or part of screen - double-tap in lower-left of screen to undo)
   - [ ] Implement atomic state "snapshots" in vector-tool code, append new states to static stack, work from top of stack to retrieve previous states?
 - [ ] Selection tool betterment
   - [x] Lasso select
