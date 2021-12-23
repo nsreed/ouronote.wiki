@@ -1,6 +1,6 @@
 ## About
 
-This is a currently a list of features and enhancements we hope to implement before launch.
+_This is mostly a list of features and enhancements we hope to implement before launch._
 
 See also [Technical Roadmap](./Technical-Roadmap) for non visible enhancements and technical features.
 
