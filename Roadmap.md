@@ -4,7 +4,7 @@ This is a currently a list of features and enhancements we hope to implement bef
 
 See also [Technical Roadmap](./Technical-Roadmap) for non visible enhancements and technical features.
 
-## Soft Launch Priorities (good enough to be shared)
+## Early Alpha - Soft Launch Priorities (good enough to be shared)
 
 - [ ] Undo (either a big ol' button, or autobook sketchbook - double-tap in lower-left of screen to undo)
   - [ ] Implement atomic state "snapshots" in vector-tool code, append new states to static stack, work from top of stack to retrieve previous states?
@@ -24,7 +24,7 @@ See also [Technical Roadmap](./Technical-Roadmap) for non visible enhancements a
 - [ ] Verify new user onboarding workflow
   - [ ] Is your mom smart enough?
 
-## Hard Launch Priorities (good enough to be used)
+## Alpha - Hard Launch Priorities (good enough to be used)
 
 - [ ] Selected Items
   - [ ] Selection context menu
