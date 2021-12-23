@@ -23,6 +23,7 @@ _Once these are done, we are at a good enough state to have limited share-able a
 - [ ] Landing page should be not just a "log in" button (maybe just use about dialog)
 - [ ] Indicate whether user can edit a loaded vector
   - [ ] Disable pen tool when user can't edit
+  - [ ] Display when in a bad login state
 - [ ] Verify new user onboarding workflow
   - [ ] Is @ultimape's mom able to use it?
 
