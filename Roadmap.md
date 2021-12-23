@@ -1,0 +1,58 @@
+## Soft Launch Priorities (good enough to be shared)
+
+- [ ] Undo (either a big ol' button, or autobook sketchbook - double-tap in lower-left of screen to undo)
+  - [ ] Implement atomic state "snapshots" in vector-tool code, append new states to static stack, work from top of stack to retrieve previous states?
+- [ ] Selection tool betterment
+  - [x] Lasso select
+  - [x] Selection intersect mode uhhh for not needing to select whole paths with bounding box?
+  - [ ] Add mode for selecting whole path vs. intersect
+- [ ] Notify user if using unsupported browser
+- [ ] Fullscreen on mobile shouldn't trigger address bar
+- [ ] Rename vectors
+- [x] Navigate to vector after creation
+- [x] Requesting edit access should favorite a vector
+- [ ] View public vector without logging in (perhaps make alternate route/auth guard)
+- [ ] Landing page should be not just a "log in" button (maybe just use about dialog)
+- [ ] Indicate whether user can edit a loaded vector
+  - [ ] Disable pen tool when user can't edit
+- [ ] Verify new user onboarding workflow
+  - [ ] Is your mom smart enough?
+
+## Hard Launch Priorities (good enough to be used)
+
+- [ ] Selected Items
+  - [ ] Selection context menu
+    - [ ] Bring to front
+    - [ ] Send to back
+    - [ ] Copy/Paste
+  - [ ] Resize selection
+  - [ ] Rotate selection
+  - [ ] Selected item properties (CHANGING STOKE COLOR IS PRIORITY)
+    - [ ] Stroke width, color, style...
+- [ ] Background image (for tracing)
+- [ ] SVG Text support
+- [ ] Quick & dirty swatch (store last ~4 colors selected by color picker)
+- [ ] Eyedropper - sets active style to style of selected line
+- [ ] Bug Report - add system capabilities (touch, digitizer)
+
+## TODO
+
+- [ ] Peerless mode/peer configuration
+- [ ] Encrypted documents
+- [ ] Golf
+- [ ] Tests
+- [ ] Cordova (or react native rewrite) for mobile/desktop
+- [ ] Non-chromium browser support
+
+## bug
+
+- [ ] User account creation
+  - [ ] passwords don't match message
+  - [ ] username taken message
+- [ ] Import is broken
+- [ ] Log out action should not load login screen before refresh (possibly navigate to home page or custom 'logging out...' page)
+- [ ] Pen stroke color can sometimes apply itself to previous paths (these paths might not sync to GUN (or aren't syncing their classNames))
+- [ ] Bug report - fix dumb. you are bad. `tail(100)`
+- [ ] Sync silently fails when peer isn't connected
+  - [ ] Local system settings deserialization causes bad state (ape's disconnecting peer + not able to make new vector)
+- [ ] Add to favorites/Request/Accept "resets" workspace (i.e., selected tool)
