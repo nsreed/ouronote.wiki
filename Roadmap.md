@@ -4,7 +4,8 @@ This is a currently a list of features and enhancements we hope to implement bef
 
 See also [Technical Roadmap](./Technical-Roadmap) for non visible enhancements and technical features.
 
-## Early Alpha - Soft Launch Priorities (good enough to be shared)
+## Early Alpha - Soft Launch Priorities
+Once these are done, we are at a good enough state to have limited share-able access to testers.
 
 - [ ] Undo (either a big ol' button or part of screen - double-tap in lower-left of screen to undo)
   - [ ] Implement atomic state "snapshots" in vector-tool code, append new states to static stack, work from top of stack to retrieve previous states?
@@ -24,7 +25,8 @@ See also [Technical Roadmap](./Technical-Roadmap) for non visible enhancements a
 - [ ] Verify new user onboarding workflow
   - [ ] Is @ultimape's mom able to use it?
 
-## Alpha - Hard Launch Priorities (good enough to be used)
+## Alpha - Hard Launch Priorities
+Once these are done, we are useable enough to be publicly shared out on a demo service.
 
 - [ ] Tool properties should hide non applicable options upon tool change
 - [ ] Selected Items
