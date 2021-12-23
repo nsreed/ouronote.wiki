@@ -1,4 +1,4 @@
-# Ouronote Roadmap / Ideas
+# Ouronote Technical Roadmap
 
 In no particular order, these are some ideas about improving this project:
 
