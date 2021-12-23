@@ -52,6 +52,7 @@ _Once these are done, we are useable enough to be publicly shared out on a demo 
 - [ ] Encrypted documents
 - [ ] Golf
 - [ ] Tests
+- [ ] Implement basic offline website features (["Progressive Web App"](https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps)).
 - [ ] Cordova (or react native rewrite) for mobile/desktop
 - [ ] Non-chromium browser support
 - [ ] Implement toggle-able dev/prod feature flags to more easily show useful debugging panels.
