@@ -1,0 +1,14 @@
+- [ ] Selected Items
+  - [ ] Selection context menu
+    - [ ] Bring to front
+    - [ ] Send to back
+    - [ ] Copy/Paste
+  - [ ] Resize selection
+  - [ ] Rotate selection
+  - [ ] Selected item properties (CHANGING STOKE COLOR IS PRIORITY)
+    - [ ] Stroke width, color, style...
+- [ ] Background image (for tracing)
+- [ ] SVG Text support
+- [ ] Quick & dirty swatch (store last ~4 colors selected by color picker)
+- [ ] Eyedropper - sets active style to style of selected line
+- [ ] Bug Report - add system capabilities (touch, digitizer)
