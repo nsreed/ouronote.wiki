@@ -1,0 +1,17 @@
+- [ ] Undo (either a big ol' button, or autobook sketchbook - double-tap in lower-left of screen to undo)
+  - [ ] Implement atomic state "snapshots" in vector-tool code, append new states to static stack, work from top of stack to retrieve previous states?
+- [ ] Selection tool betterment
+  - [x] Lasso select
+  - [x] Selection intersect mode uhhh for not needing to select whole paths with bounding box?
+  - [ ] Add mode for selecting whole path vs. intersect
+- [ ] Notify user if using unsupported browser
+- [ ] Fullscreen on mobile shouldn't trigger address bar
+- [ ] Rename vectors
+- [x] Navigate to vector after creation
+- [x] Requesting edit access should favorite a vector
+- [ ] View public vector without logging in (perhaps make alternate route/auth guard)
+- [ ] Landing page should be not just a "log in" button (maybe just use about dialog)
+- [ ] Indicate whether user can edit a loaded vector
+  - [ ] Disable pen tool when user can't edit
+- [ ] Verify new user onboarding workflow
+  - [ ] Is your mom smart enough?
