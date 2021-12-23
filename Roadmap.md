@@ -50,6 +50,7 @@ See also [Technical Roadmap](./Technical-Roadmap) for non visible enhancements a
 - [ ] Tests
 - [ ] Cordova (or react native rewrite) for mobile/desktop
 - [ ] Non-chromium browser support
+- [ ] Implement toggle-able dev/prod feature flags to more easily show useful debugging panels.
 
 ## Running list of Known Bugs
 
