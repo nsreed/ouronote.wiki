@@ -15,7 +15,7 @@ _Once these are done, we are at a good enough state to have limited share-able a
   - [x] Selection intersect mode uhhh for not needing to select whole paths with bounding box?
   - [x] Add mode for selecting whole path vs. intersect
 - [x] Notify user if using unsupported browser
-- [ ] Rename vectors
+- [x] Rename vectors
 - [x] Navigate to vector after creation
 - [ ] Requesting edit access should favorite a vector
 - [ ] View public vector without logging in (perhaps make alternate route/auth guard)
