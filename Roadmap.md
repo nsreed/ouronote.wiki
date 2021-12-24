@@ -17,7 +17,7 @@ _Once these are done, we are at a good enough state to have limited share-able a
 - [x] Notify user if using unsupported browser
 - [x] Rename vectors
 - [x] Navigate to vector after creation
-- [ ] Requesting edit access should favorite a vector
+- [x] Requesting edit access should favorite a vector
 - [ ] View public vector without logging in (perhaps make alternate route/auth guard)
 - [ ] Landing page should be not just a "log in" button (maybe just use about dialog)
 - [ ] Indicate whether user can edit a loaded vector
