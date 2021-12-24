@@ -45,10 +45,13 @@ _Once these are done, we are useable enough to be publicly shared out on a demo 
 - [ ] Quick & dirty swatch (store last ~4 colors selected by color picker)
 - [ ] Eyedropper - sets active style to style of selected line
 - [ ] Bug Report - add system capabilities (touch, digitizer)
+
+
+## TODOs
+
+_Other notable todo items unrelated to the aforementioned launch_
+
 - [ ] Better Color Picker widget?
-
-## TODO
-
 - [ ] Peerless mode/peer configuration
 - [ ] Encrypted documents
 - [ ] Golf
