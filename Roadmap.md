@@ -15,7 +15,6 @@ _Once these are done, we are at a good enough state to have limited share-able a
   - [x] Selection intersect mode uhhh for not needing to select whole paths with bounding box?
   - [ ] Add mode for selecting whole path vs. intersect
 - [ ] Notify user if using unsupported browser
-- [ ] Fullscreen on mobile shouldn't trigger address bar
 - [ ] Rename vectors
 - [x] Navigate to vector after creation
 - [ ] Requesting edit access should favorite a vector
@@ -60,6 +59,7 @@ _Once these are done, we are useable enough to be publicly shared out on a demo 
 
 ## Running list of Known Bugs
 
+- [ ] Fullscreen on mobile shouldn't trigger address bar
 - [ ] User account creation
   - [ ] passwords don't match message
   - [ ] username taken message
