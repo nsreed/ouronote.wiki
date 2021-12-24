@@ -59,6 +59,7 @@ _Once these are done, we are useable enough to be publicly shared out on a demo 
 
 ## Running list of Known Bugs
 
+- [ ] Odd random occurrence of creating a new vector not showing as editable (no toolbar) when redirected to it, but works on page refresh
 - [ ] Fullscreen on mobile shouldn't trigger address bar
 - [ ] User account creation
   - [ ] passwords don't match message
