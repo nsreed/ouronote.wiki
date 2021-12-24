@@ -10,10 +10,10 @@ _Once these are done, we are at a good enough state to have limited share-able a
 
 - [ ] Undo (either a big ol' button or part of screen - double-tap in lower-left of screen to undo)
   - [ ] Implement atomic state "snapshots" in vector-tool code, append new states to static stack, work from top of stack to retrieve previous states?
-- [ ] Selection tool betterment
+- [x] Selection tool betterment
   - [x] Lasso select
   - [x] Selection intersect mode uhhh for not needing to select whole paths with bounding box?
-  - [ ] Add mode for selecting whole path vs. intersect
+  - [x] Add mode for selecting whole path vs. intersect
 - [ ] Notify user if using unsupported browser
 - [ ] Rename vectors
 - [x] Navigate to vector after creation
