@@ -46,6 +46,7 @@ _Once these are done, we are useable enough to be publicly shared out on a demo 
 - [ ] Eyedropper - sets active style to style of selected line
 - [ ] Bug Report - add system capabilities (touch, digitizer)
 - [ ] What should we call/rename "vectors"? [Meme/Memes, 'Verse/Universes, Note/Notes]
+- [ ] Update OpenGraph Tags with actual URLS
 
 
 ## TODOs
