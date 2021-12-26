@@ -56,6 +56,7 @@ _Other notable todo items unrelated to the aforementioned launch_
 - [ ] Better Color Picker widget?
 - [ ] Peerless mode/peer configuration
 - [ ] Encrypted documents
+- [ ] Make it possible to see who has edit access to a vector
 - [ ] Device based anonymous "logins" for quickly starting to draw. Associating it with a login after the fact.
 - [ ] Golf
 - [ ] Tests
