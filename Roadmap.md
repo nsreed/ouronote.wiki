@@ -56,6 +56,7 @@ _Other notable todo items unrelated to the aforementioned launch_
 - [ ] Better Color Picker widget?
 - [ ] Peerless mode/peer configuration
 - [ ] Encrypted documents
+- [ ] Device based anonymous "logins" for quickly starting to draw. Associating it with a login after the fact.
 - [ ] Golf
 - [ ] Tests
 - [ ] Implement basic offline website features (["Progressive Web App"](https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps)).
