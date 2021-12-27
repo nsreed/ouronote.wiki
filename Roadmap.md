@@ -42,6 +42,7 @@ _Once these are done, we are useable enough to be publicly shared out on a demo 
     - [ ] Stroke width, color, style...
 - [ ] Background image (for tracing)
 - [ ] SVG Text support
+- [ ] Easy PNG export
 - [ ] Quick & dirty swatch (store last ~4 colors selected by color picker)
 - [ ] Eyedropper - sets active style to style of selected line
 - [ ] Bug Report - add system capabilities (touch, digitizer)
