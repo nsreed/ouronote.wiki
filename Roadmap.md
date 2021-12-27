@@ -8,7 +8,7 @@ See also [Technical Roadmap](./Technical-Roadmap) for non visible enhancements a
 
 _Once these are done, we are at a good enough state to have limited share-able access to testers._
 
-- [ ] Undo (either a big ol' button or part of screen - double-tap in lower-left of screen to undo)
+- [x] Undo (either a big ol' button or part of screen - double-tap in lower-left of screen to undo)
   - [ ] Implement atomic state "snapshots" in vector-tool code, append new states to static stack, work from top of stack to retrieve previous states?
 - [x] Selection tool betterment
   - [x] Lasso select
@@ -18,12 +18,12 @@ _Once these are done, we are at a good enough state to have limited share-able a
 - [x] Rename vectors
 - [x] Navigate to vector after creation
 - [x] Requesting edit access should favorite a vector
-- [ ] View public vector without logging in (perhaps make alternate route/auth guard)
-- [ ] Landing page should be not just a "log in" button (maybe just use about dialog)
-- [ ] Indicate whether user can edit a loaded vector
-  - [ ] Disable pen tool when user can't edit
-  - [ ] Display when in a bad login state
-- [ ] Verify new user onboarding workflow
+- [x] View public vector without logging in (perhaps make alternate route/auth guard)
+- [x] Landing page should be not just a "log in" button (maybe just use about dialog)
+- [x] Indicate whether user can edit a loaded vector
+  - [x] Disable pen tool when user can't edit
+  - [?] Display when in a bad login state
+- [x] Verify new user onboarding workflow
   - [ ] Is @ultimape's mom able to use it?
 
 ## Alpha - Hard Launch Priorities
@@ -66,6 +66,7 @@ _Other notable todo items unrelated to the aforementioned launch_
   - [ ] Possibly a full PhoneGap/Cordova (or react native rewrite) for mobile/desktop
 - [ ] Non-chromium browser support
 - [ ] Implement toggle-able dev/prod feature flags to more easily show useful debugging panels.
+- [ ] Create random name/title generator to help users not have "untitled" new vectors.
 
 ## Running list of Known Bugs
 
