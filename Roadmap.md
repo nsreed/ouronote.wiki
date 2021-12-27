@@ -48,7 +48,8 @@ _Once these are done, we are useable enough to be publicly shared out on a demo 
 - [ ] Options for variable pen stroke smoothing
 - [ ] Bug Report - add system capabilities (touch, digitizer)
 - [ ] What should we call/rename "vectors"? [Meme/Memes, 'Verse/Universes, Note/Notes]
-- [ ] Update OpenGraph Tags with actual URLS
+- [ ] Get a URL to publish under subdomain?
+  - [ ] Update OpenGraph Tags with actual URLS
 
 
 ## TODOs
