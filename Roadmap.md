@@ -50,6 +50,10 @@ _Once these are done, we are useable enough to be publicly shared out on a demo 
 - [ ] What should we call/rename "vectors"? [Meme/Memes, 'Verse/Universes, Note/Notes]
 - [ ] Get a URL to publish under subdomain?
   - [ ] Update OpenGraph Tags with actual URLS
+- [ ] Ensure that licensing has been set up in a way that allows user creations to be licensed independently
+  - [ ] Any content templates etc. have been labeled as being available for the user to use freely
+  - [ ] A disclaimer upon using the 'view' feature allows for public viewing of the content with the software
+  - [ ] The ability to flag shared content under a particular license
 
 
 ## TODOs
