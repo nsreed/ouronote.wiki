@@ -30,7 +30,13 @@ _Once these are done, we are at a good enough state to have limited share-able a
 
 _Once these are done, we are useable enough to be publicly shared out on a demo service._
 
-- [ ] Tool properties should hide non applicable options upon tool change
+- [ ] Easy PNG export
+- [ ] SVG Text support
+- [ ] Background image (for tracing)
+- [x] Tool properties should hide non applicable options upon tool change
+- [ ] User account creation
+  - [ ] passwords don't match message
+  - [ ] username taken message
 - [ ] Selected Items
   - [ ] Selection context menu
     - [ ] Bring to front
@@ -40,9 +46,6 @@ _Once these are done, we are useable enough to be publicly shared out on a demo 
   - [ ] Rotate selection
   - [ ] Selected item properties (CHANGING STOKE COLOR IS PRIORITY)
     - [ ] Stroke width, color, style...
-- [ ] Background image (for tracing)
-- [ ] SVG Text support
-- [ ] Easy PNG export
 - [ ] Quick & dirty swatch (store last ~4 colors selected by color picker)
 - [ ] Eyedropper - sets active style to style of selected line
 - [ ] Options for variable pen stroke smoothing
@@ -56,10 +59,10 @@ _Once these are done, we are useable enough to be publicly shared out on a demo 
 
 _Other notable todo items unrelated to the aforementioned launch_
 
+- [ ] Make it possible to see who has edit access to a vector
 - [ ] Better Color Picker widget?
 - [ ] Peerless mode/peer configuration
 - [ ] Encrypted documents
-- [ ] Make it possible to see who has edit access to a vector
 - [ ] Device based anonymous "logins" for quickly starting to draw. Associating it with a login after the fact.
 - [ ] Golf
 - [ ] Tests
@@ -73,9 +76,6 @@ _Other notable todo items unrelated to the aforementioned launch_
 
 - [ ] Odd random occurrence of creating a new vector not showing as editable (no toolbar) when redirected to it, but works on page refresh
 - [ ] Fullscreen on mobile shouldn't trigger address bar
-- [ ] User account creation
-  - [ ] passwords don't match message
-  - [ ] username taken message
 - [ ] Import is broken
 - [ ] Log out action should not load login screen before refresh (possibly navigate to home page or custom 'logging out...' page)
 - [ ] Pen stroke color can sometimes apply itself to previous paths (these paths might not sync to GUN (or aren't syncing their classNames))
@@ -83,3 +83,55 @@ _Other notable todo items unrelated to the aforementioned launch_
 - [ ] Sync silently fails when peer isn't connected
   - [ ] Local system settings deserialization causes bad state (ape's disconnecting peer + not able to make new vector)
 - [ ] Add to favorites/Request/Accept "resets" workspace (i.e., selected tool)
+
+## UX Testing Notes
+
+_The following are observations made during UX testing_
+
+Login
+
+- [ ] user creation is hanging/softlocking
+
+View
+
+- [ ] Need on-screen message explaining that user must log in
+- [ ] After clicking edit, progress bar should come with "redirecting" message and/or fade the screen
+- [ ] Move info link and/or change color to draw less attention
+
+Editor
+
+- [ ] Clear selection when changing to a drawing tool
+- [ ] Right-click is triggering pen tool
+- [ ] Right-click > Save Image should have a background color
+- [ ] Give ability to share either an edit or view link
+- [ ] Needs tooltip/callout when new edit requests arrive
+- [ ] "undo" is confusing, since it only applies to lines - maybe clear the undo stack when performing an un-undoable action
+- [ ] Needs more obvious "back" button - maybe different icon
+- [ ] Greedy Select property for rectangle select
+- [ ] Create a single select tool where "mode" property can switch between lasso and rectangle
+- [ ] Updates to tool properties is hard to notice (needs more space and/or animation)
+- [ ] Pan and Move icons might be ambiguous?
+
+Invite Requests
+
+- [ ] Make accept/deny buttons more prominent (FABs?)
+- [ ] Limit list and/or window width to prevent aliases from being too far away from buttons
+
+Download
+
+- [ ] Should have choice between PNG, SVG, or paper JSON
+- [ ] PNG should have background color option
+
+System Settings
+
+- [ ] Needs a "back" button
+
+Confirmation Dialog
+
+- [x] "yes" should be the leftmost option
+- [ ] "no" can still be default
+
+Peer Statistics
+
+- [ ] Possibly disable via feature flag
+- [ ] Needs explanation for what the window does
