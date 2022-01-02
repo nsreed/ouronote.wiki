@@ -71,6 +71,7 @@ _Other notable todo items unrelated to the aforementioned launch_
 - [ ] Device based anonymous "logins" for quickly starting to draw. Associating it with a login after the fact.
 - [ ] Golf
 - [ ] Tests
+- [ ] Get production builds functional, specifically to enable minification & caching/cache-busting on live copies.
 - [ ] Implement basic offline website features (["Progressive Web App"](https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps)).
   - [ ] Possibly a full PhoneGap/Cordova (or react native rewrite) for mobile/desktop
 - [ ] Non-chromium browser support
