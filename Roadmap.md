@@ -33,6 +33,7 @@ _Once these are done, we are useable enough to be publicly shared out on a demo 
 - [ ] Easy PNG export
 - [ ] SVG Text support
 - [ ] Background image (for tracing)
+  - [ ] User wanted to drag an image in to drop it on the page.
 - [x] Tool properties should hide non applicable options upon tool change
 - [ ] User account creation
   - [ ] passwords don't match message
