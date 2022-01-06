@@ -2,10 +2,10 @@
 
 - [Wiki Home](./home)
   - [Roadmap](./Roadmap)
-    - [Alpha (Soft Launch)](./Roadmap-Alpha-(Soft-Launch))
-    - [Alpha (Hard Launch)](./Roadmap-Alpha-(Hard-Launch))
+    - [Alpha (Soft Launch)](./Alpha-(Soft-Launch))
+    - [Alpha (Hard Launch)](./Alpha-(Hard-Launch))
   - [Technical Roadmap](./Technical-Roadmap)
   - Outstanding Items
-    - [Current TODOs](./Alpha-Todo)
-    - [Running list of Known Bugs](./Alpha-Known-Bugs)
-    - [UX Testing Notes](./Alpha-Ux-Testing-Notes)
+    - [Current TODOs](./Todo)
+    - [Running list of Known Bugs](./Known-Bugs)
+    - [UX Testing Notes](./Ux-Testing-Notes)
