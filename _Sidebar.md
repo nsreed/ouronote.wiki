@@ -1,7 +1,7 @@
 ## Index
 
 - [Wiki Home](./home)
-  - [Roadmap](./Roadmap.md)
+  - [Roadmap](./Roadmap)
     - [Alpha (Soft Launch)](./Roadmap-Alpha-(Soft-Launch))
     - [Alpha (Hard Launch)](./Roadmap-Alpha-(Hard-Launch))
   - Outstanding Items
