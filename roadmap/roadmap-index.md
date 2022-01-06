@@ -6,6 +6,7 @@ See also [Technical Roadmap](./technical-roadmap) for non visible enhancements a
 
 NOTE: These need to be populated with links, but we can't know the links until we upload to github.
 
+force roadmap rerender
 
 ## Early Alpha - Soft Launch Priorities
 
