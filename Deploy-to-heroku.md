@@ -1,0 +1,9 @@
+Replace "my-app" with the name of your heroku app.
+
+```bash
+ng build log --configuration production
+ng build demo --configuration production
+docker-compose build
+heroku container:push web --app my-app
+heroku container:release web --app my-app
+```
