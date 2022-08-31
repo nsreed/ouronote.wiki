@@ -1,6 +1,7 @@
 Replace "[my-app]" with the name of your heroku app.
 
 ```bash
+yarn install
 yarn build:all:prod
 yarn postinstall
 cd app-server
