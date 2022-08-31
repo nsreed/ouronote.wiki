@@ -4,7 +4,9 @@ First we use yarn to download all the packages:
 yarn install
 ```
 
-Once the packages are available, we can use yarn to run the NPM build commands to set up a docker container for Heroku
+Once the packages are available, we can use yarn to run the NPM build commands.
+
+This will set up a docker container for deploying to Heroku.
 
 ```bash
 yarn build:all:prod
@@ -22,8 +24,9 @@ heroku container:push web --app [my-app]
 heroku container:release web --app [my-app]
 ```
 
-If you get `Error: docker push exited with Error: 1` when running the Heroku push or release
-then you also have to tell Heroku to login as well using this command:
+If you get `Error: docker push exited with Error: 1` when running the Heroku push or release commands...
+You also have to tell Heroku to login as well using this command:
+
 ```bash
 heroku container:login
 ```
