@@ -1,7 +1,7 @@
 First we use yarn to download all the packages:
 
 ```bash
-yarn install
+npm install
 ```
 
 Once the packages are available, we can use yarn to run the NPM build commands.
@@ -9,8 +9,8 @@ Once the packages are available, we can use yarn to run the NPM build commands.
 This will set up a docker container for deploying to Heroku.
 
 ```bash
-yarn build:all:prod
-yarn postinstall
+npm run build:all:prod
+npm run postinstall
 ```
 
 Now with the docker container ready to deploy, we can push it to Heroku.
